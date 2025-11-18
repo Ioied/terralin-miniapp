@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual World - Welcome</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Virtual World</div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="login.html" class="nav-link">Login</a>
+                <a href="register.html" class="nav-link">Register</a>
+                <div class="language-selector">
+                    <select id="languageSelect">
+                        <option value="en">English</option>
+                        <option value="ru">Русский</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="hero">
+            <div class="container">
+                <h1 data-i18n="welcome.title">Welcome to Virtual World</h1>
+                <p data-i18n="welcome.description">A virtual world where every user is a resident of a country. Read news, participate in discussions, and be part of your region's life.</p>
+                <div class="hero-actions">
+                    <a href="register.html" class="btn btn-primary" data-i18n="welcome.register">Register</a>
+                    <a href="login.html" class="btn btn-secondary" data-i18n="welcome.login">Login</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 data-i18n="features.title">Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3 data-i18n="features.news">News</h3>
+                        <p data-i18n="features.newsDesc">Stay updated with the latest news from your region and the world.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 data-i18n="features.discussions">Discussions</h3>
+                        <p data-i18n="features.discussionsDesc">Participate in discussions about news and events.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 data-i18n="features.events">Events</h3>
+                        <p data-i18n="features.eventsDesc">Discover world events and regional happenings.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Virtual World. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+

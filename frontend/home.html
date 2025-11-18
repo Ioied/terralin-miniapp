@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Virtual World</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Virtual World</div>
+            <div class="nav-menu">
+                <a href="home.html" class="nav-link active">Home</a>
+                <a href="city.html" class="nav-link">My City</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <div class="language-selector">
+                    <select id="languageSelect">
+                        <option value="en">English</option>
+                        <option value="ru">Русский</option>
+                    </select>
+                </div>
+                <button id="logoutBtn" class="btn btn-small">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <h1 data-i18n="home.title">World Map & Events</h1>
+            
+            <section class="world-map-section">
+                <h2 data-i18n="home.worldMap">World Map</h2>
+                <div id="worldMap" class="world-map">
+                    <!-- Интерактивная карта будет здесь -->
+                    <p data-i18n="home.mapPlaceholder">World map visualization coming soon...</p>
+                </div>
+            </section>
+
+            <section class="events-section">
+                <h2 data-i18n="home.worldEvents">World Events</h2>
+                <div id="eventsList" class="events-list">
+                    <!-- События будут загружены через API -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
+
+

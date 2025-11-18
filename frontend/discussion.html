@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discussion - Virtual World</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Virtual World</div>
+            <div class="nav-menu">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="city.html" class="nav-link">My City</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <div class="language-selector">
+                    <select id="languageSelect">
+                        <option value="en">English</option>
+                        <option value="ru">Русский</option>
+                    </select>
+                </div>
+                <button id="logoutBtn" class="btn btn-small">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <div id="newsArticle" class="news-article">
+                <!-- Новость будет загружена -->
+            </div>
+
+            <section class="discussions-section">
+                <h2 data-i18n="discussion.title">Discussions</h2>
+                <div id="discussionsList" class="discussions-list">
+                    <!-- Обсуждения будут загружены -->
+                </div>
+                
+                <div class="create-discussion">
+                    <h3 data-i18n="discussion.create">Create Discussion</h3>
+                    <form id="createDiscussionForm">
+                        <input type="text" id="discussionTitle" placeholder="Discussion title (optional)">
+                        <button type="submit" class="btn btn-primary" data-i18n="discussion.createBtn">Create</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/discussion.js"></script>
+</body>
+</html>
+
+
